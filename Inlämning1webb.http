@@ -1,0 +1,6 @@
+@Inlämning1webb_HostAddress = http://localhost:5019
+
+GET {{Inlämning1webb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
